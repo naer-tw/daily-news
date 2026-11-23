@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>兒少與教育議題的國教盟日報 - 2026-11-23</title>
+<meta property="og:title" content="兒少與教育議題的國教盟日報 - 2026年11月23日">
+<meta property="og:description" content="每日 3 則台灣、2 則國際重大兒少與教育議題，附 AI 心得整理。國教行動聯盟。">
+<meta property="og:image" content="https://naer-tw.github.io/daily-news/og-image.png?v=2026-11-23">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://naer-tw.github.io/daily-news/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root {
+  --primary: #5c1a30;
+  --primary-light: #7a2840;
+  --accent: #e8553d;
+  --accent-light: #f07060;
+  --accent-bg: #fef4f0;
+  --ink: #1a1a2e;
+  --ink-muted: #6b7280;
+  --bg: #faf9f7;
+  --card: #ffffff;
+  --border: #e5e3dc;
+  --border-strong: #1a1a2e;
+}
+[data-theme="dark"] {
+  --primary: #f07060; --primary-light: #f59090;
+  --accent: #f07060; --accent-bg: #2a1410;
+  --ink: #f1f5f9; --ink-muted: #94a3b8;
+  --bg: #0f172a; --card: #1e293b; --border: #334155; --border-strong: #f1f5f9;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'Noto Sans TC', -apple-system, BlinkMacSystemFont, 'PingFang TC', sans-serif;
+  font-size: 16px;
+  line-height: 1.75;
+  color: var(--ink);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+}
+.theme-toggle {
+  position: fixed; top: 20px; right: 20px;
+  background: var(--card); border: 1px solid var(--border);
+  width: 40px; height: 40px; border-radius: 999px;
+  cursor: pointer; font-size: 18px; z-index: 100;
+}
+header {
+  background: var(--card); border-bottom: 2px solid var(--primary);
+  padding: 40px 20px 32px; text-align: center;
+}
+header .badge {
+  display: inline-block; font-size: 12px; font-weight: 700;
+  letter-spacing: 0.1em; color: var(--accent); margin-bottom: 12px;
+}
+header h1 {
+  font-size: clamp(24px, 4vw, 36px); font-weight: 900;
+  letter-spacing: -0.01em; color: var(--primary);
+  margin: 0 0 12px; line-height: 1.3;
+}
+header .date {
+  font-size: 15px; color: var(--ink-muted);
+  font-variant-numeric: tabular-nums; margin-bottom: 20px;
+}
+nav {
+  display: flex; justify-content: center; gap: 8px; flex-wrap: wrap;
+}
+nav a {
+  padding: 8px 18px; border: 1px solid var(--border);
+  border-radius: 999px; font-size: 14px; font-weight: 500;
+  color: var(--ink); text-decoration: none;
+  background: var(--bg); transition: all 0.15s;
+}
+nav a:hover, nav a.active {
+  background: var(--primary); color: white; border-color: var(--primary);
+}
+main {
+  max-width: 760px; margin: 0 auto; padding: 40px 20px 80px;
+}
+section { margin-bottom: 56px; }
+section h2 {
+  font-size: 22px; font-weight: 800; color: var(--primary);
+  margin: 0 0 24px; padding-bottom: 12px;
+  border-bottom: 3px solid var(--primary);
+  letter-spacing: -0.005em;
+}
+section .section-desc {
+  font-size: 14px; color: var(--ink-muted);
+  margin: -16px 0 24px;
+}
+.card {
+  background: var(--card); border: 1px solid var(--border);
+  padding: 24px; margin-bottom: 16px; border-radius: 8px;
+  position: relative; transition: border-color 0.15s;
+}
+.card:hover { border-color: var(--accent); }
+.card .rank {
+  position: absolute; top: 20px; right: 24px;
+  font-size: 28px; font-weight: 900; color: var(--accent);
+  font-variant-numeric: tabular-nums; line-height: 1;
+}
+.card .title {
+  font-size: 19px; font-weight: 700; line-height: 1.4;
+  margin: 0 60px 12px 0; letter-spacing: -0.005em;
+}
+.card .title a {
+  color: var(--ink); text-decoration: none;
+  border-bottom: 1px solid transparent;
+}
+.card .title a:hover { border-bottom-color: var(--accent); }
+.card .meta {
+  font-size: 13px; color: var(--ink-muted);
+  margin-bottom: 12px; display: flex; gap: 16px; flex-wrap: wrap;
+}
+.card .meta .score {
+  display: inline-block; padding: 2px 8px;
+  background: var(--accent-bg); color: var(--accent);
+  border-radius: 4px; font-size: 11px; font-weight: 600;
+}
+.card .summary {
+  font-size: 15px; color: var(--ink);
+  line-height: 1.75; opacity: 0.9;
+}
+.card .orig {
+  margin-top: 12px; padding-top: 12px;
+  border-top: 1px dashed var(--border);
+  font-size: 13px; color: var(--ink-muted);
+}
+.card .orig summary { cursor: pointer; opacity: 0.7; }
+.card .orig p { margin-top: 8px; font-style: italic; }
+.aabe-card { border-left: 3px solid var(--accent); }
+.empty-state {
+  background: var(--card); border: 1px dashed var(--border);
+  padding: 32px; text-align: center; border-radius: 8px;
+}
+.empty-state .empty-title {
+  font-size: 16px; font-weight: 700; color: var(--ink-muted);
+  margin-bottom: 8px;
+}
+.empty-state .empty-desc {
+  font-size: 14px; color: var(--ink-muted);
+  line-height: 1.7; max-width: 480px; margin: 0 auto;
+}
+.ai-insight {
+  background: linear-gradient(135deg, #fef4f0 0%, #fff 100%);
+  border: 1px solid var(--accent); border-radius: 12px;
+  padding: 32px; margin-top: 32px;
+}
+[data-theme="dark"] .ai-insight {
+  background: linear-gradient(135deg, #2a1410 0%, var(--card) 100%);
+}
+.ai-insight h2 {
+  color: var(--accent); border-bottom-color: var(--accent);
+}
+.ai-insight .ai-badge {
+  display: inline-block; font-size: 11px; font-weight: 700;
+  letter-spacing: 0.1em; color: var(--accent);
+  border: 1px solid var(--accent); padding: 2px 8px;
+  border-radius: 4px; margin-bottom: 16px; text-transform: uppercase;
+}
+.ai-insight p {
+  font-size: 16px; line-height: 1.9;
+  margin-bottom: 14px;
+}
+.ai-insight p:last-child { margin-bottom: 0; }
+footer {
+  text-align: center; padding: 40px 20px;
+  color: var(--ink-muted); font-size: 13px;
+  border-top: 1px solid var(--border);
+}
+footer a { color: var(--ink-muted); }
+@media print {
+  .theme-toggle, nav { display: none; }
+  .card { break-inside: avoid; }
+}
+@media (max-width: 600px) {
+  header { padding: 24px 16px; }
+  main { padding: 28px 14px 60px; }
+  .card { padding: 18px; }
+  .card .title { font-size: 17px; margin-right: 50px; }
+  .card .rank { font-size: 22px; top: 16px; right: 18px; }
+  .ai-insight { padding: 22px 18px; }
+}
+</style>
+</head>
+<body>
+
+<button class="theme-toggle" onclick="toggleTheme()" aria-label="切換深色模式">🌙</button>
+
+<header>
+  <div class="badge">每日 18:00 自動更新</div>
+  <h1>兒少與教育議題的國教盟日報</h1>
+  <div class="date">2026年11月23日（週一）</div>
+  <nav>
+    <a href="https://naer-tw.github.io/daily-news/" class="active">日報</a>
+    <a href="https://naer-tw.github.io/daily-news/archive/weekly/2026-W48.html">週報</a>
+    <a href="https://naer-tw.github.io/daily-news/archive/monthly/2026-11.html">月報</a>
+  </nav>
+</header>
+
+<main>
+
+<section id="taiwan">
+  <h2>台灣重大議題</h2>
+  <div class="section-desc">過去 24 小時內，依議題重要性、政府/立法訊號、權威媒體加權，分數 ≥ 5 才入榜</div>
+  
+  
+<article class="card">
+  <div class="rank">#1</div>
+  <h3 class="title"><a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zVlJ4S0tsQkhscElMNTR4VElKSmNtdXVmMGJtdWs2TEMzU3VVWnFsY25IVVAzdjNjMW9ZXzhrcGREdlJKMUc2bVlkcThaVTd3R3UzdlZRbnRzazZXblZaR9IBZkFVX3lxTE9JcVE3T2Npbm5Tc1FCTmo4c2VxUWNZV2JsLTdCOUYydW10STNWZ1ZHT1lkVUtkeVNGY2IxRWVxUHAzY2g4SEc5RlB0a3h0WkJRdUVxRVo3TTBQTi1Da04zM01OY1NKZw?oc=5" target="_blank" rel="noopener">蔣萬安大車掃 支持者肯定拆公館圓環 兒虐案待檢討 - 自由時報</a></h3>
+  <div class="meta"><span class="source">自由時報</span><span class="age age-fresh">12 小時前</span><span class="score">議題分數 10</span></div>
+  <p class="summary">蔣萬安大車掃 支持者肯定拆公館圓環 兒虐案待檢討 自由時報</p>
+</article>
+
+<article class="card">
+  <div class="rank">#2</div>
+  <h3 class="title"><a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE9iMldLV243VldrS0l6UXpzOUpvVlJYNFplT2pXUHdVeTlZOGtfamtQVHV1UGpvNkhiRzhxREJUUWxfaEhlTnd3bnZQY0ZtbUVsTG9TU1BrRTRGYXNMaEN4VXZQaGNEQdIBa0FVX3lxTFBsTTNrenJRRHBqeXQxVFM1c0FoOThoWlJDVTdKRTJkSDl1QzlXU0h6bDNCYzBrVmNOVThSb19vbl9tYmh5VnlaLUxuRXYzMnFKZnl0U0x0NU9PX0NqeVJRRFFsNUdCQnZCc21j?oc=5" target="_blank" rel="noopener">防AI作弊措施惹議 南韓教育部長請辭 - 自由時報</a></h3>
+  <div class="meta"><span class="source">自由時報</span><span class="age age-fresh">8 小時前</span><span class="score">議題分數 9</span></div>
+  <p class="summary">防AI作弊措施惹議 南韓教育部長請辭 自由時報</p>
+</article>
+
+<article class="card">
+  <div class="rank">#3</div>
+  <h3 class="title"><a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3R2FrWFdwTEFGTmU0V19aMk5ubERTTWVFT1ZTRzJmbDVndGpONjFQeVBmbWdRdDJMZVhOOWFaUkYybFo0cElCNFhWNWJNOE82MVYtVm9n0gFWQVVfeXFMUDdHYWtYV3BMQUZOZTRXX1oyTm5sRFNNZUVPVlNHMmZsNWd0ak42MVB5UGZtZ1F0MkxlWE45YVpSRjJsWjRwSUI0WFY1Yk04TzYxVi1Wb2c?oc=5" target="_blank" rel="noopener">教師育兒權益擴大 教育部修法產假延長至72日、新增育兒假60日 - UDN</a></h3>
+  <div class="meta"><span class="source">UDN</span><span class="age age-fresh">5 小時前</span><span class="score">議題分數 8</span></div>
+  <p class="summary">教師育兒權益擴大 教育部修法產假延長至72日、新增育兒假60日 UDN</p>
+</article>
+  
+<details class="extended">
+  <summary>延伸觀察（分數 3-4，未達 Top 3 門檻）— 共 5 則</summary>
+  <ul><li><a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE1nNVBDcVVVdGwzOXdvejdnUllLYmk0OXdYZ3cxZ2R3MHcxYWRJOXNOUlZwSWlFV3RVN29iZE1FYm1lV1lNd1NXRXcwRjMtdw?oc=5" target="_blank" rel="noopener">點教育》幼兒園老師不在孩子身邊，就不算是在工作嗎？ | 諄筆群 | 評論 - 風傳媒</a><span class="ext-meta">風傳媒 · <span style="all:unset" class="age age-fresh">12 小時前</span></span></li>
+<li><a href="https://news.google.com/rss/articles/CBMi_gNBVV95cUxPZG5iUlFmWnJGazFWTUp2MUdNaFlPbF9IRlVKUkZCMzVNMDlqVnNuVGNhbTJRdGJ6LVViM1NBcGczSG1TWTU0cjBnSkRsMXc4dzhIRTY5OWhNSno2bS1QZW9PaVNmWk9uZmZfOWZvVjExQlZKS1RVWTZGa0dfRkNia1FHLThrSTNSZlJKanYyVmwwRFZuUnBqS1hBZ3lZalVBRGk4cEppVzBvU3R2T19EYUZzdk1IZ0FBUzV6WndlQkwwTUZXeF9RdF9Cd0pvUEZfME1jd3NZekxjWUFJN3FzY0E3UnRPN3VhLVJwcXcyRnozNFpLUHRwY0FUaUZkSjVERnRFQjVSTG0tN3ctWkhfUWg2QUpUMk5Na0d1V1lmSEk5WHd2bUtWUlZYeWxXVW00Y2xVSk12NUpMTlJiOHlyUWdkQy1EcDBhbDEzNjNtdlkwejZhUlNQcXJrX01ZWEVmRE82T01vZG9GdU45djlBbU5obUU4bjZoeTZkaXVtREFIck9rV0lfYzhtYXhjbDR2WUlnWm05TnJaUHJWc2NYQWFOczFnV19EQ3ZIWExmTmdZTTMyejdPZ1pocGVmQTR4cWxnaE5HQ0xhU3o5RGN2bVBmdFg1WGJlbHE4SkVJdHBLeFFBRm9NWnFhMG5mcjEwNGdBbkhkWlJ5cUZ5REE?oc=5" target="_blank" rel="noopener">2歲可讀幼兒園？內地托班新政非全線放開 家長報名前須核實學位 - 堅料網</a><span class="ext-meta">堅料網 · <span style="all:unset" class="age age-fresh">12 分前</span></span></li>
+<li><a href="https://news.google.com/rss/articles/CBMif0FVX3lxTFBGQWlkZ21uVVlqQ2NYemszY2FJcEhPLXhGWV9OLWxmN29TLWhEcjJ3MXdTazREWWdOSlFhbnlfOVhLandleDByUWE0V0lqaEFLeHhXSUF5andaUGc0SEN6aElOenJZUWc4b1JkRC1mSWVnTUtscXotWkdzOEE0RDQ?oc=5" target="_blank" rel="noopener">教育部全球資訊網 - 教育部全球資訊網</a><span class="ext-meta">教育部全球資訊網 · <span style="all:unset" class="age age-fresh">1 小時前</span></span></li>
+<li><a href="https://news.google.com/rss/articles/CBMiU0FVX3lxTE9KZHRMZ1pOa29zVHhQSWVpMWtPT3oyN3VhYzg2YXZCY2MwSFVqY3JfUUp3WUdyVHRlMUdXYXZVa0VYVUYyQ3ZYY2VVMDZOU01MMTdZ?oc=5" target="_blank" rel="noopener">宜蘭學子跨域競賽戰力爆棚 林燈基金會深耕教育再獲教育部頒贈水晶獎肯定 - 台灣好報</a><span class="ext-meta">台灣好報 · <span style="all:unset" class="age age-fresh">2 小時前</span></span></li>
+<li><a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE9LR1VyajNEa1JYQTljdnVSd0RXZTNUaWo3WUt6WVM1UWpodDJEVXlpalRnVlFJLU5ySW5Halh5TUJOQWhxZ3lzM29lSU1LY0dSQlE?oc=5" target="_blank" rel="noopener">嘉市幼教再傳捷報！蘭潭國小附幼勇奪教育部教學卓越獎金質獎 - 蕃新聞</a><span class="ext-meta">蕃新聞 · <span style="all:unset" class="age age-fresh">7 小時前</span></span></li></ul>
+</details>
+</section>
+
+<section id="international">
+  <h2>國際重大議題</h2>
+  <div class="section-desc">每日精選 2 則，來源：BBC / Guardian / Google News / Straits Times</div>
+  
+<article class="card">
+  <div class="rank">#1</div>
+  <h3 class="title"><a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcG9COUJkRG1MMUtJSDA0NmFHZGFUMnp5TXlpQWx2SldGT0VyNDBOaHhOTzl4ZWJYWTRhRGxRRkNVamxxNEZfWnE3cERTbWRpcU1QSXlxcExldV9VZ2pxXzBtRVFpYmozMjFmU19SX3ZKVlhzVS1DODFmY0ZvTllya19CbXhGS3dJWHFrcEZzMkFBTldSb2NpeGdBTzFWSkJ5eWcwdHJwRHVwSlE?oc=5" target="_blank" rel="noopener">世界兒童日之後：聯合國兒童基金會與拉哥斯呼籲政府保護每位兒童</a></h3>
+  <div class="meta"><span class="source">GoogleNewsEN / Independent Newspaper Nigeria</span><span class="age age-fresh">8 小時前</span><span class="score">議題分數 10</span></div>
+  <p class="summary">聯合國兒童基金會（UNICEF）與奈及利亞拉哥斯州在世界兒童日後，共同呼籲政府落實保護每一位兒童的承諾與行動。</p>
+  <details class="orig"><summary>原文標題</summary><p>Beyond World Children’s Day: UNICEF, Lagos Challenge Government To Protect Every Child - Independent Newspaper Nigeria</p></details>
+</article>
+
+<article class="card">
+  <div class="rank">#2</div>
+  <h3 class="title"><a href="https://www.theguardian.com/education/2026/nov/22/trump-immigration-crackdown-international-students" target="_blank" rel="noopener">川普移民緊縮政策使國際學生遠離美國大學</a></h3>
+  <div class="meta"><span class="source">Guardian / Unknown</span><span class="age age-fresh">21 小時前</span><span class="score">議題分數 7</span></div>
+  <p class="summary">國際學生人數下降正使美國大學損失數百萬美元學費收入，也使美國學生失去與不同文化交流的機會。</p>
+  <details class="orig"><summary>原文標題</summary><p>Trump’s immigration crackdown drives international students away from US universities</p></details>
+</article>
+</section>
+
+<section id="aabe">
+  <h2>近 7 日國教盟媒體露出</h2>
+  <div class="section-desc">關鍵字：國教盟、國教行動聯盟、王瀚陽（Google News RSS 對小眾關鍵字有 ~2 日延遲，故採 7 日視窗）</div>
+  
+<article class="card aabe-card">
+  <h3 class="title"><a href="https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BeUV5aHlacW4xWlFVU0pGSS0tZGNzRUF0VUZxM2VydkFJdFd2dGo2dHJLZWJxRXlmNHhMeFFaNFRUSWlIN2VTaTgzUVBEZWtXRWxSc1lXUW11dmo5ZjY0aERR0gFnQVVfeXFMTi03QUFfSGVXamRiNE14STBCNEpOZWFvWFRxZVFocHVoX284dTRFSlZHMUtWcGpfWWhaYjE5THlvSFZIUC1CTTJwVmNsTU5mU3RNNUJXSHZFUzU2UHNpVTlkUFUwV0l0aw?oc=5" target="_blank" rel="noopener">防狼師變更身分規避查詢 國教盟：資料庫更新不能有時間差 - 大紀元</a></h3>
+  <div class="meta"><span class="source">大紀元</span><span class="date">11/19</span></div>
+  <p class="summary">防狼師變更身分規避查詢 國教盟：資料庫更新不能有時間差 大紀元</p>
+</article>
+
+<article class="card aabe-card">
+  <h3 class="title"><a href="https://news.google.com/rss/articles/CBMiXEFVX3lxTE9QUGotOWp3Z2IyOXd6QmxydUpiVk5LeVdKTTJxOHZvbXRXZGF1OGJocFB3bFJ5MW1OMDAtdVFIMUdaRlVLWFc2YmZBNjZnYW9hcm1VTVp6NFNPa3h3?oc=5" target="_blank" rel="noopener">狼師改名恐躲過查核！教育部修法補漏洞國教盟籲明定更新期限| 教育 - 太報 TaiSounds</a></h3>
+  <div class="meta"><span class="source">太報 TaiSounds</span><span class="date">11/19</span></div>
+  <p class="summary">狼師改名恐躲過查核！教育部修法補漏洞國教盟籲明定更新期限| 教育 太報 TaiSounds</p>
+</article>
+
+<article class="card aabe-card">
+  <h3 class="title"><a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE00NDRZMUphWlFZTV9YZzBFZHJEekV0NWdYOENPME9OazBxbTQtY2pmNUxOZ1N3aGUtUVEwSDNLUkJDbGxuOWJjR0swNUkzVjlwams0YkdzMzB1eUNzNk00Vk54YnE0dnE0WXN5enZ3?oc=5" target="_blank" rel="noopener">防不適任人員改名躲查詢 國教盟促教部訂資料更新時限 - 中時新聞網</a></h3>
+  <div class="meta"><span class="source">中時新聞網</span><span class="date">11/19</span></div>
+  <p class="summary">防不適任人員改名躲查詢 國教盟促教部訂資料更新時限 中時新聞網</p>
+</article>
+
+<article class="card aabe-card">
+  <h3 class="title"><a href="https://news.google.com/rss/articles/CBMiUEFVX3lxTFBENzlUUWMwaVZ2czZYSjg4MHBRZTNia1g5aWpVMm9YQmxEb0FZVGVDajdhVDJ6Q1RWOVJJWkVUaEduNXlva1JiOG1IekNIR2530gFWQVVfeXFMUFpVeU96cFFvUVVkM3JWZDQ1V2pDczJicm5XV3VVaEVFSndyZ0FoRU43TDY2Q09tZy14UXB6cVNFeHJqbF9FMEozSzVYdUZZb09zRXVFMVE?oc=5" target="_blank" rel="noopener">教育部修法防狼師改名重返校園 國教盟：資料更新時限應說清楚 - UDN</a></h3>
+  <div class="meta"><span class="source">UDN</span><span class="date">11/19</span></div>
+  <p class="summary">教育部修法防狼師改名重返校園 國教盟：資料更新時限應說清楚 UDN</p>
+</article>
+
+<article class="card aabe-card">
+  <h3 class="title"><a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rSE5pMEs3bFpIWEVObXFQeWVabWxGanlqLXpnRTA3V19vWDEwYzd3Z2ktcjZvZlBTZGtuTTZXM2Z3WXNCNjJmN0R0eFRwRXRrSzZTbVdqU1dscldfdFlzR3hUVG7SAWpBVV95cUxONGFmOUs2czdQNUs3dkpFaERuMHJPUHc2dUR6OU83YUlfWU41WXJDcWpaVVNxeUVaZngyTlpYWGY5dG1sYXdadFhNWWVJdWNkOURmODFRNnZWWkE4dnVzWlVVN0lNaUZhNWtB?oc=5" target="_blank" rel="noopener">教育部修法防不適任教師改名規避查詢 國教盟籲補漏洞 - 自由時報</a></h3>
+  <div class="meta"><span class="source">自由時報</span><span class="date">11/19</span></div>
+  <p class="summary">教育部修法防不適任教師改名規避查詢 國教盟籲補漏洞 自由時報</p>
+</article>
+</section>
+
+<section id="candidates">
+  <h2>今天值得開題</h2>
+  <div class="section-desc">日報替理事長挑出的候選，請在 LINE 回「做＋部門／不做／觀察」</div>
+  
+<article class="card">
+  <h3 class="title">夏莉絲幼兒園虐童案受害家長公開發聲，還原下跪蔣萬安與會面沈伯洋過程</h3>
+  <div class="meta"><span class="source">建議 重大 · 家長部</span></div>
+  <p class="summary">涉及兒少人身安全與托育機構監管機制，可檢視現行稽查與通報制度執行落差</p>
+  <p class="summary">來源：<a href="https://news.google.com/rss/articles/CBMiakFVX3lxTFBHV1dHOVl1N0JHemFSV18tekctUkFVMzVMUmk5eVA2aVJydHlHeXB1VXFnbUtrVmV1WWM2cEVqYk4wTTZ2Ti1sNHliWU5VeXhFMmxIVV9OdlJOY3RBbVp2a0tDNVlIOWxxSXfSAW9BVV95cUxONjFQVDFxOF9hQTRVb0Ryek1iRFlrZkZfSFN2R3hBRDRidFp4cVJ3V2tJY0Vwb0RlUWk4T0lLMEk5VGMxc0ItSFBWTUx6eUJ6TXQtSFBGNGV5OXRqN2lZRElFWE1lMUJSVWNZTnd1N1U?oc=5" target="_blank" rel="noopener">自由時報</a>（只有一個來源）</p>
+</article>
+
+<article class="card">
+  <h3 class="title">教育部修法擴大教師育兒權益，產假延長至72日、新增育兒假60日</h3>
+  <div class="meta"><span class="source">建議 一般 · 家長部</span></div>
+  <p class="summary">涉及教師工作權與育兒政策，可觀察對教育現場人力調配與友善育兒環境的影響</p>
+  <p class="summary">來源：<a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3R2FrWFdwTEFGTmU0V19aMk5ubERTTWVFT1ZTRzJmbDVndGpONjFQeVBmbWdRdDJMZVhOOWFaUkYybFo0cElCNFhWNWJNOE82MVYtVm9n0gFWQVVfeXFMUDdHYWtYV3BMQUZOZTRXX1oyTm5sRFNNZUVPVlNHMmZsNWd0ak42MVB5UGZtZ1F0MkxlWE45YVpSRjJsWjRwSUI0WFY1Yk04TzYxVi1Wb2c?oc=5" target="_blank" rel="noopener">UDN</a>（只有一個來源）</p>
+</article>
+
+<article class="card">
+  <h3 class="title">岡山國小教師霸凌案校長遭解職，教師工會召集退休教師陳抗</h3>
+  <div class="meta"><span class="source">建議 重大 · 家長部</span></div>
+  <p class="summary">涉及校園霸凌處理與不適任教師懲處程序，凸顯行政裁量與教師團體間的衝突張力</p>
+  <p class="summary">來源：<a href="https://news.google.com/rss/articles/CBMiT0FVX3lxTE1MdXZMX2ZLNm5NejNxS1ROT1NNSWxraXZaVmZ5SndST09kdkEzM2tRTHRwQ290NjdITld0clhwbldTc1V3cGFwUGZBNW0zZTQ?oc=5" target="_blank" rel="noopener">公視新聞</a>（只有一個來源）</p>
+</article>
+  
+<div class="empty-state">
+  <p class="empty-desc">目前每一題走到哪一步，請看<a href="https://claude.ai/artifact/UYGwjUYkBzJ4yGodUiHUGa" target="_blank" rel="noopener">快速倡議看板</a></p>
+</div>
+</section>
+
+<section class="ai-insight" id="insight">
+  <h2>國教盟小編心得整理</h2>
+  <div class="ai-badge">由 Claude Sonnet 4.5 協助整理</div>
+  <p>今日核心趨勢圍繞兒少保護與教師權益兩大主軸。夏莉絲幼兒園虐童案受害家長發聲，兒虐防治機制再受檢視；教育部同步修法擴大教師育兒假，顯示政策面正朝友善育兒方向調整。</p><p>跨議題串連方面，南韓教育部長因AI作弊防制措施倉促請辭，凸顯新興科技對考試公平性的衝擊；對照台灣，國教盟本週針對狼師改名規避查詢的修法建議獲五家媒體報導，資料庫更新時效問題成為兒少保護的關鍵環節。</p><p>建議一：可考慮持續關注夏莉絲案後續司法與行政處理程序，並檢視現行托育機構稽查與不適任人員通報機制是否存在時間差或執行落差。<br>建議二：值得觀察南韓AI作弊防制經驗，預先研析台灣各級考試制度面對生成式AI的應對準備度，避免倉促決策引發爭議。</p>
+</section>
+
+</main>
+
+<footer>
+  <p>本日報由國教行動聯盟（AABE）每日 18:00 自動生成 · 6 大議題類別 + 4 國際來源 + AI 觀察整理</p>
+  <p>網址：<a href="https://naer-tw.github.io/daily-news/">naer-tw.github.io/daily-news/</a></p>
+</footer>
+
+<script>
+function toggleTheme() {
+  var t = document.body.dataset.theme;
+  document.body.dataset.theme = (t === 'dark') ? 'light' : 'dark';
+  localStorage.setItem('theme', document.body.dataset.theme);
+  document.querySelector('.theme-toggle').textContent = document.body.dataset.theme === 'dark' ? '☀️' : '🌙';
+}
+(function() {
+  var saved = localStorage.getItem('theme') || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  document.body.dataset.theme = saved;
+  document.querySelector('.theme-toggle').textContent = saved === 'dark' ? '☀️' : '🌙';
+})();
+</script>
+
+</body>
+</html>
