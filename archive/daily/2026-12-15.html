@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>兒少與教育議題的國教盟日報 - 2026-12-15</title>
+<meta property="og:title" content="兒少與教育議題的國教盟日報 - 2026年12月15日">
+<meta property="og:description" content="每日 3 則台灣、2 則國際重大兒少與教育議題，附 AI 心得整理。國教行動聯盟。">
+<meta property="og:image" content="https://naer-tw.github.io/daily-news/og-image.png?v=2026-12-15">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://naer-tw.github.io/daily-news/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root {
+  --primary: #5c1a30;
+  --primary-light: #7a2840;
+  --accent: #e8553d;
+  --accent-light: #f07060;
+  --accent-bg: #fef4f0;
+  --ink: #1a1a2e;
+  --ink-muted: #6b7280;
+  --bg: #faf9f7;
+  --card: #ffffff;
+  --border: #e5e3dc;
+  --border-strong: #1a1a2e;
+}
+[data-theme="dark"] {
+  --primary: #f07060; --primary-light: #f59090;
+  --accent: #f07060; --accent-bg: #2a1410;
+  --ink: #f1f5f9; --ink-muted: #94a3b8;
+  --bg: #0f172a; --card: #1e293b; --border: #334155; --border-strong: #f1f5f9;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'Noto Sans TC', -apple-system, BlinkMacSystemFont, 'PingFang TC', sans-serif;
+  font-size: 16px;
+  line-height: 1.75;
+  color: var(--ink);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+}
+.theme-toggle {
+  position: fixed; top: 20px; right: 20px;
+  background: var(--card); border: 1px solid var(--border);
+  width: 40px; height: 40px; border-radius: 999px;
+  cursor: pointer; font-size: 18px; z-index: 100;
+}
+header {
+  background: var(--card); border-bottom: 2px solid var(--primary);
+  padding: 40px 20px 32px; text-align: center;
+}
+header .badge {
+  display: inline-block; font-size: 12px; font-weight: 700;
+  letter-spacing: 0.1em; color: var(--accent); margin-bottom: 12px;
+}
+header h1 {
+  font-size: clamp(24px, 4vw, 36px); font-weight: 900;
+  letter-spacing: -0.01em; color: var(--primary);
+  margin: 0 0 12px; line-height: 1.3;
+}
+header .date {
+  font-size: 15px; color: var(--ink-muted);
+  font-variant-numeric: tabular-nums; margin-bottom: 20px;
+}
+nav {
+  display: flex; justify-content: center; gap: 8px; flex-wrap: wrap;
+}
+nav a {
+  padding: 8px 18px; border: 1px solid var(--border);
+  border-radius: 999px; font-size: 14px; font-weight: 500;
+  color: var(--ink); text-decoration: none;
+  background: var(--bg); transition: all 0.15s;
+}
+nav a:hover, nav a.active {
+  background: var(--primary); color: white; border-color: var(--primary);
+}
+main {
+  max-width: 760px; margin: 0 auto; padding: 40px 20px 80px;
+}
+section { margin-bottom: 56px; }
+section h2 {
+  font-size: 22px; font-weight: 800; color: var(--primary);
+  margin: 0 0 24px; padding-bottom: 12px;
+  border-bottom: 3px solid var(--primary);
+  letter-spacing: -0.005em;
+}
+section .section-desc {
+  font-size: 14px; color: var(--ink-muted);
+  margin: -16px 0 24px;
+}
+.card {
+  background: var(--card); border: 1px solid var(--border);
+  padding: 24px; margin-bottom: 16px; border-radius: 8px;
+  position: relative; transition: border-color 0.15s;
+}
+.card:hover { border-color: var(--accent); }
+.card .rank {
+  position: absolute; top: 20px; right: 24px;
+  font-size: 28px; font-weight: 900; color: var(--accent);
+  font-variant-numeric: tabular-nums; line-height: 1;
+}
+.card .title {
+  font-size: 19px; font-weight: 700; line-height: 1.4;
+  margin: 0 60px 12px 0; letter-spacing: -0.005em;
+}
+.card .title a {
+  color: var(--ink); text-decoration: none;
+  border-bottom: 1px solid transparent;
+}
+.card .title a:hover { border-bottom-color: var(--accent); }
+.card .meta {
+  font-size: 13px; color: var(--ink-muted);
+  margin-bottom: 12px; display: flex; gap: 16px; flex-wrap: wrap;
+}
+.card .meta .score {
+  display: inline-block; padding: 2px 8px;
+  background: var(--accent-bg); color: var(--accent);
+  border-radius: 4px; font-size: 11px; font-weight: 600;
+}
+.card .summary {
+  font-size: 15px; color: var(--ink);
+  line-height: 1.75; opacity: 0.9;
+}
+.card .orig {
+  margin-top: 12px; padding-top: 12px;
+  border-top: 1px dashed var(--border);
+  font-size: 13px; color: var(--ink-muted);
+}
+.card .orig summary { cursor: pointer; opacity: 0.7; }
+.card .orig p { margin-top: 8px; font-style: italic; }
+.aabe-card { border-left: 3px solid var(--accent); }
+.empty-state {
+  background: var(--card); border: 1px dashed var(--border);
+  padding: 32px; text-align: center; border-radius: 8px;
+}
+.empty-state .empty-title {
+  font-size: 16px; font-weight: 700; color: var(--ink-muted);
+  margin-bottom: 8px;
+}
+.empty-state .empty-desc {
+  font-size: 14px; color: var(--ink-muted);
+  line-height: 1.7; max-width: 480px; margin: 0 auto;
+}
+.ai-insight {
+  background: linear-gradient(135deg, #fef4f0 0%, #fff 100%);
+  border: 1px solid var(--accent); border-radius: 12px;
+  padding: 32px; margin-top: 32px;
+}
+[data-theme="dark"] .ai-insight {
+  background: linear-gradient(135deg, #2a1410 0%, var(--card) 100%);
+}
+.ai-insight h2 {
+  color: var(--accent); border-bottom-color: var(--accent);
+}
+.ai-insight .ai-badge {
+  display: inline-block; font-size: 11px; font-weight: 700;
+  letter-spacing: 0.1em; color: var(--accent);
+  border: 1px solid var(--accent); padding: 2px 8px;
+  border-radius: 4px; margin-bottom: 16px; text-transform: uppercase;
+}
+.ai-insight p {
+  font-size: 16px; line-height: 1.9;
+  margin-bottom: 14px;
+}
+.ai-insight p:last-child { margin-bottom: 0; }
+footer {
+  text-align: center; padding: 40px 20px;
+  color: var(--ink-muted); font-size: 13px;
+  border-top: 1px solid var(--border);
+}
+footer a { color: var(--ink-muted); }
+@media print {
+  .theme-toggle, nav { display: none; }
+  .card { break-inside: avoid; }
+}
+@media (max-width: 600px) {
+  header { padding: 24px 16px; }
+  main { padding: 28px 14px 60px; }
+  .card { padding: 18px; }
+  .card .title { font-size: 17px; margin-right: 50px; }
+  .card .rank { font-size: 22px; top: 16px; right: 18px; }
+  .ai-insight { padding: 22px 18px; }
+}
+</style>
+</head>
+<body>
+
+<button class="theme-toggle" onclick="toggleTheme()" aria-label="切換深色模式">🌙</button>
+
+<header>
+  <div class="badge">每日 18:00 自動更新</div>
+  <h1>兒少與教育議題的國教盟日報</h1>
+  <div class="date">2026年12月15日（週二）</div>
+  <nav>
+    <a href="https://naer-tw.github.io/daily-news/" class="active">日報</a>
+    <a href="https://naer-tw.github.io/daily-news/archive/weekly/2026-W51.html">週報</a>
+    <a href="https://naer-tw.github.io/daily-news/archive/monthly/2026-12.html">月報</a>
+  </nav>
+</header>
+
+<main>
+
+<section id="taiwan">
+  <h2>台灣重大議題</h2>
+  <div class="section-desc">過去 24 小時內，依議題重要性、政府/立法訊號、權威媒體加權，分數 ≥ 5 才入榜</div>
+  
+  
+<article class="card">
+  <div class="rank">#1</div>
+  <h3 class="title"><a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE1ob2pza2JNTzI3VUZQR3lKMWQxZi1fVkJHNmItcGtXWXlxMVJ5T1ZuV1JVWDRiU1prWVJJME1haDM4bjF4b1BHeEZNWEQzWHc1S25mYzh6VjE3QUdpcnExcDd2NWVteERVQ2fSAW9BVV95cUxQMFpMWE02ZUtuaEdwNDRDbVRtTndUeUhnbDhFMEFPSGpXZWd6SDI2aDN6d1B0aWo1QnRqaGw2SF80WmNremdlTkFZeXlTRnVORTFOUHNIQ0FFZjhGM28tUmp3ck5KYThhNVpoTTNFbkU?oc=5" target="_blank" rel="noopener">沈伯洋拋公幼3至5歲缺額轉「0到2歲托育」卓揆：儘快推方案 - 自由時報</a></h3>
+  <div class="meta"><span class="source">自由時報</span><span class="age age-fresh">1 小時前</span><span class="score">議題分數 8</span></div>
+  <p class="summary">沈伯洋拋公幼3至5歲缺額轉「0到2歲托育」卓揆：儘快推方案 自由時報</p>
+</article>
+
+<article class="card">
+  <div class="rank">#2</div>
+  <h3 class="title"><a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE5rajd3R3VrTjdUSUZkbVpqSjBfZS16TjlWOFhLdmg1NlNTUlM4XzQtNjJicDQzVndTN3RMZ2lja2FUMUdDakZ3V3R0OUxlNG9sRV9kZFN0MC1PVUhyeVJZ?oc=5" target="_blank" rel="noopener">教育部發布AI教學指引 列不歧視、護隱私等7原則 - 中央社 CNA</a></h3>
+  <div class="meta"><span class="source">中央社 CNA</span><span class="age age-fresh">5 小時前</span><span class="score">議題分數 7</span></div>
+  <p class="summary">教育部發布AI教學指引 列不歧視、護隱私等7原則 中央社 CNA</p>
+</article>
+
+<article class="card">
+  <div class="rank">#3</div>
+  <h3 class="title"><a href="https://news.google.com/rss/articles/CBMiXEFVX3lxTE81RnFEdGVLbHQ2NmJPZEZfQ0Mtc1A1eDBwYkZIWFpIMFJCc1JGZ3Fnd0Q3dnVHTmVuMnF2b3hKYmtVWVpfUnM2RmlLRmVCVjFNRlZQOEhha2dZSWNi?oc=5" target="_blank" rel="noopener">工作群PO「精子游動」片！北醫狼師性騷7人丟飯碗 怒告教育部吞敗 - 元氣網</a></h3>
+  <div class="meta"><span class="source">元氣網</span><span class="age age-fresh">7 小時前</span><span class="score">議題分數 6</span></div>
+  <p class="summary">工作群PO「精子游動」片！北醫狼師性騷7人丟飯碗 怒告教育部吞敗 元氣網</p>
+</article>
+  
+<details class="extended">
+  <summary>延伸觀察（分數 3-4，未達 Top 3 門檻）— 共 5 則</summary>
+  <ul><li><a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CeU5pampkTVBOZzRaNlNUOGdiLXlncUFoUVN3RDZVdGdZa2tQZ3RDZVVSM0N3QzV0aFZLU1dFeE5vTXV0NUk4Snl5VUxlS3BfSWc1UU5n?oc=5" target="_blank" rel="noopener">沈伯洋質詢聚焦0到2歲托育 卓榮泰允將檢討 | NOWNEWS今日新聞 - LINE TODAY</a><span class="ext-meta">LINE TODAY · <span style="all:unset" class="age age-fresh">2 小時前</span></span></li>
+<li><a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE13cS16OHZ4MGZmUlNPb2ZaN2lKZDdXRDRDRi0wTDRic09XLUh4dDZIRlBuMjJWalNJZ00zeEZ6SjRBS3RVd2FST0N5UC1BdDQwdE9SMUhsYVFjLWNuM3RrZWJlblptbHk0OW5kR2pB?oc=5" target="_blank" rel="noopener">從素養扎根到與AI共學 教育部發布校長、教師及家長指引 - 教育廣播電台</a><span class="ext-meta">教育廣播電台 · <span style="all:unset" class="age age-fresh">5 小時前</span></span></li>
+<li><a href="https://news.google.com/rss/articles/CBMi-gJBVV95cUxQcnhTbTVmT2VPblZ1ZmVmRWNLYzdVWUIySlpBRVVwLUpGeFhNQUIwb0hLSGwyNDJ2cl9fcDMwNUNVNGp2TkJlYkhZejRDcGc0Rjl2REJjNGpxdmRfdTR0b0Z1US1kR3VYWS04ZlJyOW5kZnNfLU5pRVpHbG42VDZUb1QxNzFSUzl5VENDUTBveWstbDg0TGlzTVVvZWNyTmU5SU1EamtsN3BrUzZJbl8wOC1RMGFTUHdxSDNsSDNYdVJuSVNMU3dlNE9Hc0hLXzJsNDNESXlWc2NVbEYzZUZUQ2dUSE1USlZnYk1KZUFHNVVEU2RxZ0RTbFhwNjJEdUlrNl9FbzRnN05zRC1oclhLbjRjWC1uRFFBRjFzZWc5TzJUTVZjem5TaGx1X1VMVVpiWEw2LV92NHo2ZWQxUDRpczdmMGxaazNjSVk4a0E0M25lcVNzNlJNM1huNUcwT1dCV3ZORkduZkE2N2NvXzdMeTRnY1p0TU1Xc3c?oc=5" target="_blank" rel="noopener">校事會議退場最快本週宣布！教育部17日諮詢會議 最遲明年1月完成 - LIFE 生活網</a><span class="ext-meta">LIFE 生活網 · <span style="all:unset" class="age age-fresh">20 小時前</span></span></li>
+<li><a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE1yeFZSbVNGQjhxQWRUem9TeE9LVXVzWkNGNHVacmMzYk1KUXFNMWdDY3BrdWhlYThpdFRaQTE0NFFSNTFXa3d6TXd5TUxKdw?oc=5" target="_blank" rel="noopener">互助喘息更有感！衛福部推長照3.0互助喘息服務家庭照顧者「顧一時段換兩倍喘息」 | 黃天如 | 新聞 - 風傳媒</a><span class="ext-meta">風傳媒 · <span style="all:unset" class="age age-fresh">4 小時前</span></span></li>
+<li><a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Mc09xbXN4VV8teC01MFUzQ3dYT0tydHYzT1NOWG1sT0NvU2NFamdsRFZsekRNQnNzc0ZDZlNyNVJWOHlFcnZuV3ZnUFl3RzFhckJacVp2NWN4dmxnblFfcGpMMA?oc=5" target="_blank" rel="noopener">迎接2029年PISA首度評量AI素養！教育部推6指引手冊從國小扎根AI教育 - 科技島</a><span class="ext-meta">科技島 · <span style="all:unset" class="age age-fresh">6 小時前</span></span></li></ul>
+</details>
+</section>
+
+<section id="international">
+  <h2>國際重大議題</h2>
+  <div class="section-desc">每日精選 2 則，來源：BBC / Guardian / Google News / Straits Times</div>
+  
+<article class="card">
+  <div class="rank">#1</div>
+  <h3 class="title"><a href="https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMnliOGg1ZEFsVHBZSzRkbTQ5SllpbjRJNlZzVHVfTGk1MzQxZWczd0xwbnhzVTJYT2lvSDY3QzlsWVhNeWZDR1NjdExfWHA5Z2J2MWo5b1BBcmwwT1FPSTd0NmlEUnhZQ21TNUQzLXZManhBN084cUV4QzBuVG4tX3ktMUktV090NHJlVXVjQTJZWjFYZUpuTEFtR1JZWHFoS2N3TThhZDk5NE85QnM4ZnVmbVBtS2pxeVE2eWw2QVo4dw?oc=5" target="_blank" rel="noopener">（翻譯失敗）</a></h3>
+  <div class="meta"><span class="source">GoogleNewsEN / Unicef</span><span class="age age-fresh">5 小時前</span><span class="score">議題分數 10</span></div>
+  <p class="summary">FAST FACTS: UNICEF marks 80 years of transforming children’s lives, but millions remain vulnerable to conflict, poverty, climate hazards, and inequality Unicef</p>
+  <details class="orig"><summary>原文標題</summary><p>FAST FACTS: UNICEF marks 80 years of transforming children’s lives, but millions remain vulnerable to conflict, poverty, climate hazards, and inequality - Unicef</p></details>
+</article>
+
+<article class="card">
+  <div class="rank">#2</div>
+  <h3 class="title"><a href="https://news.google.com/rss/articles/CBMivwFBVV95cUxPcDV2emZMR0hMdzh0RF9TcWhERnVZVGRSZE5KWTJxTmI5Rkx1eURoMHkwLXlUQXpVSjVkOTJoMkg5d1MtNnlfMDR5OXpDbEIwQUdQV1Z3MlhXOXpvaWxCeHJGdW4xTU9vOEtjd2JPWUI4ajNnQjFMdnRYNEd4WHEtRG1YMXJfV2VpMDFtb0ZNdXoyTVZ2T1h4Tlg0M2IxVDlkZkk3TEdBOVV4RDhGdVM1SGxFSUVJY2ZuMDdtbjFRVQ?oc=5" target="_blank" rel="noopener">（翻譯失敗）</a></h3>
+  <div class="meta"><span class="source">GoogleNewsEN / Unicef</span><span class="age age-fresh">22 小時前</span><span class="score">議題分數 10</span></div>
+  <p class="summary">Operational update on escalating conflict in Blue Nile State and its impact on children Unicef</p>
+  <details class="orig"><summary>原文標題</summary><p>Operational update on escalating conflict in Blue Nile State and its impact on children - Unicef</p></details>
+</article>
+</section>
+
+<section id="aabe">
+  <h2>近 7 日國教盟媒體露出</h2>
+  <div class="section-desc">關鍵字：國教盟、國教行動聯盟、王瀚陽（Google News RSS 對小眾關鍵字有 ~2 日延遲，故採 7 日視窗）</div>
+  
+<article class="card aabe-card">
+  <h3 class="title"><a href="https://news.google.com/rss/articles/CBMixwJBVV95cUxPMHN5QzZCX0VoNDVUMmc3SHRUeDh1dkFJa0ZVbzZkSThHT3l6Z1FCVG15aFpkdjNKeVpfRGx6NTgwWmZCcDVPcWx4Ul9NLURpeVNpcmU2a0VlY2JCc3dQUkhMR3h1QVd5cmJYcUcyVXVQbmtwZ0c0b0dscjJfNHF6WE5ZVmJaT21rektnTUtmYmcwd25ZWmZ0djE3YXVKQVd5SDM0QUdNTG82NUVSbWpwTWFoeHYxXzhnTUFXTjRDenBydGlDUmo3OWlvSkpqQmRJUlIyc3Q2ZVBsdWpKcG9rT01SQXRIVkMzdk40X3FzVWRieXBvVHJFMVZpU1NpRFd4UHVhMnJBVjNraDZ2NHdxaDVBNC1fY3VEam91b3ZHZXowY2RwX0dOTGd6dVUyVnBSOC1EdkhOb3BleVUyTmZWM2g4bExuRnc?oc=5" target="_blank" rel="noopener">校事會議去留受關注 國教盟籲替代制度先到位 - 台灣大紀元</a></h3>
+  <div class="meta"><span class="source">台灣大紀元</span><span class="date">12/12</span></div>
+  <p class="summary">校事會議去留受關注 國教盟籲替代制度先到位 台灣大紀元</p>
+</article>
+
+<article class="card aabe-card">
+  <h3 class="title"><a href="https://news.google.com/rss/articles/CBMiUEFVX3lxTFBsRkZhdy1ob3dWMmRUcG9zRTJ5cmRwVmpGX1lOa0E2aUhrdklWelk2RDFzSXpZNzU1a1BPSFZMdndfelFOcF9YandLcmQ0czNV0gFWQVVfeXFMT2luWXVudngzVklmX1FQSzlQLUpHc1p5YlQ1SDNmV293V1U0VXRMNzI3UHZvbEJFU09aQ19zcUl5ME5HZHRXQ1B3TUlPc21JQnlfWjBtMFE?oc=5" target="_blank" rel="noopener">鄭英耀盼任內廢校事會議 國教盟憂如何銜接？籲先公布替代制度 - UDN</a></h3>
+  <div class="meta"><span class="source">UDN</span><span class="date">12/14</span></div>
+  <p class="summary">鄭英耀盼任內廢校事會議 國教盟憂如何銜接？籲先公布替代制度 UDN</p>
+</article>
+
+<article class="card aabe-card">
+  <h3 class="title"><a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTE80U3hjVWZ5aWZranI0OHptTGM2TF8yd29SVXEzbHQwa1JtWGJsX3d4SVROTElzdU12NWRBOFlOY3QxRzMyb0pCQ0ZMdjBpWWwxTEV4Z09RYk9TbjZRWXZJQWlvRFjSAWpBVV95cUxPSENaQVQ3ZHd2OXhudTA5LWhuOE5kXzhEUVpRWVcwQ2tlQ0Y3YnBicjl6WXFPamJNa0pqLU4za093c2N4Mmc1MGtzWHFyZ1dmSFI4VEpJUVdSVHpRQkc5LWIxUTRlN1liZDJ3?oc=5" target="_blank" rel="noopener">校事會議存廢引關注 國教盟提4大訴求兼顧師生權益 - 自由時報</a></h3>
+  <div class="meta"><span class="source">自由時報</span><span class="date">12/14</span></div>
+  <p class="summary">校事會議存廢引關注 國教盟提4大訴求兼顧師生權益 自由時報</p>
+</article>
+</section>
+
+<section id="candidates">
+  <h2>今天值得開題</h2>
+  <div class="section-desc">日報替理事長挑出的候選，請在 LINE 回「做＋部門／不做／觀察」</div>
+  
+<div class="empty-state">
+  <p class="empty-title">今天沒有建議開題的新聞</p>
+</div>
+  
+<div class="empty-state">
+  <p class="empty-desc">目前每一題走到哪一步，請看<a href="https://claude.ai/artifact/UYGwjUYkBzJ4yGodUiHUGa" target="_blank" rel="noopener">快速倡議看板</a></p>
+</div>
+</section>
+
+<section class="ai-insight" id="insight">
+  <h2>國教盟小編心得整理</h2>
+  <div class="ai-badge">由 Claude Sonnet 4.5 協助整理</div>
+  <p>⚠️ AI 心得失敗（HTTP 401）：{"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Ci3KKfRCAuBBZJEpGsKcY"}</p>
+</section>
+
+</main>
+
+<footer>
+  <p>本日報由國教行動聯盟（AABE）每日 18:00 自動生成 · 6 大議題類別 + 4 國際來源 + AI 觀察整理</p>
+  <p>網址：<a href="https://naer-tw.github.io/daily-news/">naer-tw.github.io/daily-news/</a></p>
+</footer>
+
+<script>
+function toggleTheme() {
+  var t = document.body.dataset.theme;
+  document.body.dataset.theme = (t === 'dark') ? 'light' : 'dark';
+  localStorage.setItem('theme', document.body.dataset.theme);
+  document.querySelector('.theme-toggle').textContent = document.body.dataset.theme === 'dark' ? '☀️' : '🌙';
+}
+(function() {
+  var saved = localStorage.getItem('theme') || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  document.body.dataset.theme = saved;
+  document.querySelector('.theme-toggle').textContent = saved === 'dark' ? '☀️' : '🌙';
+})();
+</script>
+
+</body>
+</html>
