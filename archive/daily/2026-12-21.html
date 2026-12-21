@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>兒少與教育議題的國教盟日報 - 2026-12-21</title>
+<meta property="og:title" content="兒少與教育議題的國教盟日報 - 2026年12月21日">
+<meta property="og:description" content="每日 3 則台灣、2 則國際重大兒少與教育議題，附 AI 心得整理。國教行動聯盟。">
+<meta property="og:image" content="https://naer-tw.github.io/daily-news/og-image.png?v=2026-12-21">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://naer-tw.github.io/daily-news/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root {
+  --primary: #5c1a30;
+  --primary-light: #7a2840;
+  --accent: #e8553d;
+  --accent-light: #f07060;
+  --accent-bg: #fef4f0;
+  --ink: #1a1a2e;
+  --ink-muted: #6b7280;
+  --bg: #faf9f7;
+  --card: #ffffff;
+  --border: #e5e3dc;
+  --border-strong: #1a1a2e;
+}
+[data-theme="dark"] {
+  --primary: #f07060; --primary-light: #f59090;
+  --accent: #f07060; --accent-bg: #2a1410;
+  --ink: #f1f5f9; --ink-muted: #94a3b8;
+  --bg: #0f172a; --card: #1e293b; --border: #334155; --border-strong: #f1f5f9;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'Noto Sans TC', -apple-system, BlinkMacSystemFont, 'PingFang TC', sans-serif;
+  font-size: 16px;
+  line-height: 1.75;
+  color: var(--ink);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+}
+.theme-toggle {
+  position: fixed; top: 20px; right: 20px;
+  background: var(--card); border: 1px solid var(--border);
+  width: 40px; height: 40px; border-radius: 999px;
+  cursor: pointer; font-size: 18px; z-index: 100;
+}
+header {
+  background: var(--card); border-bottom: 2px solid var(--primary);
+  padding: 40px 20px 32px; text-align: center;
+}
+header .badge {
+  display: inline-block; font-size: 12px; font-weight: 700;
+  letter-spacing: 0.1em; color: var(--accent); margin-bottom: 12px;
+}
+header h1 {
+  font-size: clamp(24px, 4vw, 36px); font-weight: 900;
+  letter-spacing: -0.01em; color: var(--primary);
+  margin: 0 0 12px; line-height: 1.3;
+}
+header .date {
+  font-size: 15px; color: var(--ink-muted);
+  font-variant-numeric: tabular-nums; margin-bottom: 20px;
+}
+nav {
+  display: flex; justify-content: center; gap: 8px; flex-wrap: wrap;
+}
+nav a {
+  padding: 8px 18px; border: 1px solid var(--border);
+  border-radius: 999px; font-size: 14px; font-weight: 500;
+  color: var(--ink); text-decoration: none;
+  background: var(--bg); transition: all 0.15s;
+}
+nav a:hover, nav a.active {
+  background: var(--primary); color: white; border-color: var(--primary);
+}
+main {
+  max-width: 760px; margin: 0 auto; padding: 40px 20px 80px;
+}
+section { margin-bottom: 56px; }
+section h2 {
+  font-size: 22px; font-weight: 800; color: var(--primary);
+  margin: 0 0 24px; padding-bottom: 12px;
+  border-bottom: 3px solid var(--primary);
+  letter-spacing: -0.005em;
+}
+section .section-desc {
+  font-size: 14px; color: var(--ink-muted);
+  margin: -16px 0 24px;
+}
+.card {
+  background: var(--card); border: 1px solid var(--border);
+  padding: 24px; margin-bottom: 16px; border-radius: 8px;
+  position: relative; transition: border-color 0.15s;
+}
+.card:hover { border-color: var(--accent); }
+.card .rank {
+  position: absolute; top: 20px; right: 24px;
+  font-size: 28px; font-weight: 900; color: var(--accent);
+  font-variant-numeric: tabular-nums; line-height: 1;
+}
+.card .title {
+  font-size: 19px; font-weight: 700; line-height: 1.4;
+  margin: 0 60px 12px 0; letter-spacing: -0.005em;
+}
+.card .title a {
+  color: var(--ink); text-decoration: none;
+  border-bottom: 1px solid transparent;
+}
+.card .title a:hover { border-bottom-color: var(--accent); }
+.card .meta {
+  font-size: 13px; color: var(--ink-muted);
+  margin-bottom: 12px; display: flex; gap: 16px; flex-wrap: wrap;
+}
+.card .meta .score {
+  display: inline-block; padding: 2px 8px;
+  background: var(--accent-bg); color: var(--accent);
+  border-radius: 4px; font-size: 11px; font-weight: 600;
+}
+.card .summary {
+  font-size: 15px; color: var(--ink);
+  line-height: 1.75; opacity: 0.9;
+}
+.card .orig {
+  margin-top: 12px; padding-top: 12px;
+  border-top: 1px dashed var(--border);
+  font-size: 13px; color: var(--ink-muted);
+}
+.card .orig summary { cursor: pointer; opacity: 0.7; }
+.card .orig p { margin-top: 8px; font-style: italic; }
+.aabe-card { border-left: 3px solid var(--accent); }
+.empty-state {
+  background: var(--card); border: 1px dashed var(--border);
+  padding: 32px; text-align: center; border-radius: 8px;
+}
+.empty-state .empty-title {
+  font-size: 16px; font-weight: 700; color: var(--ink-muted);
+  margin-bottom: 8px;
+}
+.empty-state .empty-desc {
+  font-size: 14px; color: var(--ink-muted);
+  line-height: 1.7; max-width: 480px; margin: 0 auto;
+}
+.ai-insight {
+  background: linear-gradient(135deg, #fef4f0 0%, #fff 100%);
+  border: 1px solid var(--accent); border-radius: 12px;
+  padding: 32px; margin-top: 32px;
+}
+[data-theme="dark"] .ai-insight {
+  background: linear-gradient(135deg, #2a1410 0%, var(--card) 100%);
+}
+.ai-insight h2 {
+  color: var(--accent); border-bottom-color: var(--accent);
+}
+.ai-insight .ai-badge {
+  display: inline-block; font-size: 11px; font-weight: 700;
+  letter-spacing: 0.1em; color: var(--accent);
+  border: 1px solid var(--accent); padding: 2px 8px;
+  border-radius: 4px; margin-bottom: 16px; text-transform: uppercase;
+}
+.ai-insight p {
+  font-size: 16px; line-height: 1.9;
+  margin-bottom: 14px;
+}
+.ai-insight p:last-child { margin-bottom: 0; }
+footer {
+  text-align: center; padding: 40px 20px;
+  color: var(--ink-muted); font-size: 13px;
+  border-top: 1px solid var(--border);
+}
+footer a { color: var(--ink-muted); }
+@media print {
+  .theme-toggle, nav { display: none; }
+  .card { break-inside: avoid; }
+}
+@media (max-width: 600px) {
+  header { padding: 24px 16px; }
+  main { padding: 28px 14px 60px; }
+  .card { padding: 18px; }
+  .card .title { font-size: 17px; margin-right: 50px; }
+  .card .rank { font-size: 22px; top: 16px; right: 18px; }
+  .ai-insight { padding: 22px 18px; }
+}
+</style>
+</head>
+<body>
+
+<button class="theme-toggle" onclick="toggleTheme()" aria-label="切換深色模式">🌙</button>
+
+<header>
+  <div class="badge">每日 18:00 自動更新</div>
+  <h1>兒少與教育議題的國教盟日報</h1>
+  <div class="date">2026年12月21日（週一）</div>
+  <nav>
+    <a href="https://naer-tw.github.io/daily-news/" class="active">日報</a>
+    <a href="https://naer-tw.github.io/daily-news/archive/weekly/2026-W52.html">週報</a>
+    <a href="https://naer-tw.github.io/daily-news/archive/monthly/2026-12.html">月報</a>
+  </nav>
+</header>
+
+<main>
+
+<section id="taiwan">
+  <h2>台灣重大議題</h2>
+  <div class="section-desc">過去 24 小時內，依議題重要性、政府/立法訊號、權威媒體加權，分數 ≥ 5 才入榜</div>
+  
+  
+<article class="card">
+  <div class="rank">#1</div>
+  <h3 class="title"><a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMVjIyZVFzcTg4TEgxMUhXOV9fYWxmNTB6VXNBNkN6RTBzZjg3aFZnYzJVMDR5RldibW81VVpsSWg4QUlXTDR5M0lITlo3Y2lDVUFqME9xN3JHeTFLQmtRbA?oc=5" target="_blank" rel="noopener">【民視異言堂｜防兒虐隱私不設防?】兒虐事件頻傳立法要求影像上傳雲端第一線托育人員隱私怎保障？ - 民視新聞網</a></h3>
+  <div class="meta"><span class="source">民視新聞網</span><span class="age age-fresh">14 小時前</span><span class="score">議題分數 10</span></div>
+  <p class="summary">【民視異言堂｜防兒虐隱私不設防?】兒虐事件頻傳立法要求影像上傳雲端第一線托育人員隱私怎保障？ 民視新聞網</p>
+</article>
+
+<article class="card">
+  <div class="rank">#2</div>
+  <h3 class="title"><a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE9mOC1xcWtXUjZWRnl2TEZLWkd1ZUFVWkpCUFpOdFVjUm9UeVpIY0hKcnBsTXJIbkU4QktvNW5BNGphUHdXMGtuNGlVR2tMdFl0N1U1Q3lB?oc=5" target="_blank" rel="noopener">教育部文藝創作獎分享會 東海師生以文字為刀刃剖析自我、探問現實 - 中央社 CNA</a></h3>
+  <div class="meta"><span class="source">中央社 CNA</span><span class="age age-fresh">54 分前</span><span class="score">議題分數 7</span></div>
+  <p class="summary">教育部文藝創作獎分享會 東海師生以文字為刀刃剖析自我、探問現實 中央社 CNA</p>
+</article>
+
+<article class="card">
+  <div class="rank">#3</div>
+  <h3 class="title"><a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE1vOU15SW1yMW9iWk04RTVONk9PNXlPekI1VmpkdHpsTjBMTjJTcnhKMEhFY3VZY1NwZExONWlSaWc2UjM4SEN3VzlpVXdQQQ?oc=5" target="_blank" rel="noopener">觀點投書：把專輔當萬用備胎？在修法之前，政府欠輔導室的四個公道 | 許廷愷 | 評論 - 風傳媒</a></h3>
+  <div class="meta"><span class="source">風傳媒</span><span class="age age-fresh">12 小時前</span><span class="score">議題分數 5</span></div>
+  <p class="summary">觀點投書：把專輔當萬用備胎？在修法之前，政府欠輔導室的四個公道 | 許廷愷 | 評論 風傳媒</p>
+</article>
+  
+<details class="extended">
+  <summary>延伸觀察（分數 3-4，未達 Top 3 門檻）— 共 5 則</summary>
+  <ul><li><a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTFA3R3FZUkk0MG1ZMEdjUGdXUzlxTFRRbk1KemVYZWNvWDBxMl9LQktPRmdfb3VBYm83Zjl6c1V2aHZzbkhRSjdQdGtuTS1mS3dSbUpUdkM3Y20?oc=5" target="_blank" rel="noopener">兒少權益倡議者徐妮妮接任兒少處長基市府：為既有政策注入實務觀點| 2026九合一選舉 - udn</a><span class="ext-meta">udn · <span style="all:unset" class="age age-fresh">1 小時前</span></span></li>
+<li><a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE1acWdLMUhNMU4tYlRqNFVkREp4emRLWlpTWGRRVVQ5OXdQbHNPYUtqRjdnaEVVUlIyUUJsME9FNHpxbnpkNGVXelBQQlRlVVN6cjBDNTlsdTNRRGxZTnFxS1VoaldZUDh5bW5wZVZnTXRvQTZIZlNIVzZ5a0R4MEk?oc=5" target="_blank" rel="noopener">教育部全球資訊網 - 教育部全球資訊網</a><span class="ext-meta">教育部全球資訊網 · <span style="all:unset" class="age age-fresh">2 小時前</span></span></li>
+<li><a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE4ta1VxeXZVSERFTnZtdGNvUlUxYVVPYk1rX0dvdUtZVzdaWHp5dHlSRFpDcGM2MkpFajFfaHhpYXVrUmZZRm94SlpVNjlkWkhJSTVzZ1pJVF8?oc=5" target="_blank" rel="noopener">年度十大教育新聞「全是負面」！教師輕生案獲選頭條 濫訴、缺師惡性循環 - 梅花新聞網</a><span class="ext-meta">梅花新聞網 · <span style="all:unset" class="age age-fresh">6 小時前</span></span></li>
+<li><a href="https://news.google.com/rss/articles/CBMibkFVX3lxTFBPWnZJSHFJTUxTV2p2QmZTQmtnbmJiWjgtLXFtUGZfMHJYb0NrS2FGVVpKV2NaR1psenIxOE5TQTRzWUVBNGJ5QjRyNWtUYUk3aDJnVzJqWE82VXZxQThESkZ5Z0ktSDB6R2EyOWd3?oc=5" target="_blank" rel="noopener">教育部推出三本學生AI學習應用手冊 深化AI素養 - 教育廣播電台</a><span class="ext-meta">教育廣播電台 · <span style="all:unset" class="age age-fresh">5 小時前</span></span></li>
+<li><a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE5FSndjNHVOMVdnaklRQ3ZocjZRR0dtZU1sZkdnMGNTQmhUbDBuZ0NWeHhZcFdielVXMTRsay1VRjNVV213NTZsR3dkNlRxTFRSempiVWdaQ0dLU3JNUjBBYWlLXzM0c3oweVNSUmR3?oc=5" target="_blank" rel="noopener">教育部「新工程教育計畫」 主題式課群培育下一代工程人才 - 教育廣播電台</a><span class="ext-meta">教育廣播電台 · <span style="all:unset" class="age age-fresh">5 小時前</span></span></li></ul>
+</details>
+</section>
+
+<section id="international">
+  <h2>國際重大議題</h2>
+  <div class="section-desc">每日精選 2 則，來源：BBC / Guardian / Google News / Straits Times</div>
+  
+<article class="card">
+  <div class="rank">#1</div>
+  <h3 class="title"><a href="https://news.google.com/rss/articles/CBMi7wFBVV95cUxOWUkxcWZZUS0zcGJFcEhLNks1V0xrcDdHc3FlYU5EZGpHUTFVS01SeGk1UUgteGRFMUZPZmZQYk9hUlBiNmhJU0dZQ1BrTXBGcUVvYVRxT0I0cThzZDVlS1VZaDdhQkxEUXRGVlpybnZRSndyeTZnWFJVYUVra2xnY3Y5QWg3bnBXdThIQk5yQ3ZQS3JoMkZ0OUdQSW40WW5TR1d4SGFvWEJKX3AyZW5YUTMwN2lOWnlDU3FleTdrYXB2QWZjejRWUnZFb0FJTS1vMVM3RHlTNkExcE9va1VMNWZHSml1Y0szN2RBMXZXcw?oc=5" target="_blank" rel="noopener">（翻譯失敗）</a></h3>
+  <div class="meta"><span class="source">GoogleNewsEN / Legal Service India</span><span class="age age-fresh">2 小時前</span><span class="score">議題分數 12</span></div>
+  <p class="summary">UNICEF and the Protection of Child Rights: Examining the Role of International Law and India's Legal Framework Legal Service India</p>
+  <details class="orig"><summary>原文標題</summary><p>UNICEF and the Protection of Child Rights: Examining the Role of International Law and India's Legal Framework - Legal Service India</p></details>
+</article>
+
+<article class="card">
+  <div class="rank">#2</div>
+  <h3 class="title"><a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxNbEV5Mmw5dTY1Qzg1VWNteU5QUnY3QUN6bEJRTFdYWXpSWGFlVXp3UDItZXF1VTRMbGFXTExoTV9nYmVLMTQ1TXo3emJFMWJhQTdjR3dEUE1DOFhEV3JIUlQxTW5EZFJ1ZjZQX3VaLTdyR2dSR3JuejlWYlNYcHp0RmFkNlZOc3JNSEhxaG1sVHNKNnVidEFRelBtSTlJQlNVSVo4eXdB?oc=5" target="_blank" rel="noopener">（翻譯失敗）</a></h3>
+  <div class="meta"><span class="source">GoogleNewsEN / Newswire</span><span class="age age-fresh">2 小時前</span><span class="score">議題分數 7</span></div>
+  <p class="summary">Sri Lanka, UNICEF discuss strengthening cooperation on child welfare Newswire</p>
+  <details class="orig"><summary>原文標題</summary><p>Sri Lanka, UNICEF discuss strengthening cooperation on child welfare - Newswire</p></details>
+</article>
+</section>
+
+<section id="aabe">
+  <h2>近 7 日國教盟媒體露出</h2>
+  <div class="section-desc">關鍵字：國教盟、國教行動聯盟、王瀚陽（Google News RSS 對小眾關鍵字有 ~2 日延遲，故採 7 日視窗）</div>
+  
+<article class="card aabe-card">
+  <h3 class="title"><a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE8tZVItdXZ6VE1OWktXWGdPNENwbFFfNVlWcjJJcndxZTFab20tWE5ZU0d1aFVSbV9Pa1BUNWNraXVZRkdMTWFEbU9zR3dnd29CclRqaUxhZmhKWEQ3UFRWbEZybmxwS0hiU0E?oc=5" target="_blank" rel="noopener">當兩代對成功有不同想像 王瀚陽：尊重人生選擇，追求理想也承擔責任 - 基督教論壇報</a></h3>
+  <div class="meta"><span class="source">基督教論壇報</span><span class="date">12/16</span></div>
+  <p class="summary">當兩代對成功有不同想像 王瀚陽：尊重人生選擇，追求理想也承擔責任 基督教論壇報</p>
+</article>
+
+<article class="card aabe-card">
+  <h3 class="title"><a href="https://news.google.com/rss/articles/CBMiYkFVX3lxTE1QU1ZZY08xYzJZc3FaTHgzYkd5bG9TZ0hsbnBFdm1MV24xcXdzRVJuSUpvUVNvSHpVTzhvV0szUmFNUFBQSUhnRU5SeVVqcHV0VWwxV3N6SzN5b20zWVZoSkhn0gFnQVVfeXFMUExZbG1QLWhPUk53VHF5MjVpbFZ1VmVvUzFhNEdldUtOb2xVT0lNMUwzNUtwMXRlT1ZGTXRpcGtQWGl3d201Y0ZvRVhrQlYyT0ViWkJpSlNlZjZPQzgxeHRxOXRCYXB5VQ?oc=5" target="_blank" rel="noopener">校事會議研議退場 教師、家長團體對調查機制意見分歧 - 大紀元新聞網</a></h3>
+  <div class="meta"><span class="source">大紀元新聞網</span><span class="date">12/15</span></div>
+  <p class="summary">校事會議研議退場 教師、家長團體對調查機制意見分歧 大紀元新聞網</p>
+</article>
+
+<article class="card aabe-card">
+  <h3 class="title"><a href="https://news.google.com/rss/articles/CBMiUEFVX3lxTE9Xb1VCYWhWRjN0cnVKNHhlRkl6S3J2TGlBazJBVFR5NWhCTFlZVHk1RWdibkk5SHp0aWVSNDhUNEhXdzRHSWdYQ2dwak1lTTRN?oc=5" target="_blank" rel="noopener">校事會議擬回歸教評會機制 調查人員比例成爭點 - 信吉衛視+</a></h3>
+  <div class="meta"><span class="source">信吉衛視+</span><span class="date">12/15</span></div>
+  <p class="summary">校事會議擬回歸教評會機制 調查人員比例成爭點 信吉衛視+</p>
+</article>
+
+<article class="card aabe-card">
+  <h3 class="title"><a href="https://news.google.com/rss/articles/CBMiYkFVX3lxTE9La2pOdkQ4VmVfQmU4WmpaUm1BVDVmVktWZTI4UHM1R0ZYQ0twLXRsYWlHbFJsUEhPUjBKcU0tR3EyejRaZUxVb1llT0k1RzEtaXotNndWa29jQ0dTRFhheGF30gFnQVVfeXFMT2RLWUxvcDF0SVNoZVh0YlF0b2ZQdi1uYVdYRnZtQ3NjS2E1c1RNSnY5bm90MTBUbHBxME1Nc3pQUGZtMEFub1ppZm5IV3V4c01UVG9nTlkzekFCRV8ta3Z4NVJabl85VQ?oc=5" target="_blank" rel="noopener">校事會議去留受關注 國教盟籲替代制度先到位 - 大紀元新聞網</a></h3>
+  <div class="meta"><span class="source">大紀元新聞網</span><span class="date">12/14</span></div>
+  <p class="summary">校事會議去留受關注 國教盟籲替代制度先到位 大紀元新聞網</p>
+</article>
+
+<article class="card aabe-card">
+  <h3 class="title"><a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTE15QWhKVHQzZ2ZwUUdlV09GOFVBZzN2TU4wZ1FqLTI0cWNidHctbTA0ZFdPTnk2bHJPTk9IbWc5RnRQRFJPcjRwZEJjWm9nejRyTm1vMkpPTDBucVdnV3U5Y1RlNkPSAWpBVV95cUxQS3ZqYUVGNHlyUlJxNHJ1X1RrSUlIT1pyNThrSmhjLTd4cW92aXduanoyRE02OXVDaTRIb1J4M3loWXItTG9iVDl6OW15YXcwX29oUjQ4cmpKdnZacHJSZl9fVGdzcWVwdkFR?oc=5" target="_blank" rel="noopener">輔導教師有望獲職務加給 國教盟：不宜以接案數作發放條件 - 自由時報</a></h3>
+  <div class="meta"><span class="source">自由時報</span><span class="date">12/18</span></div>
+  <p class="summary">輔導教師有望獲職務加給 國教盟：不宜以接案數作發放條件 自由時報</p>
+</article>
+</section>
+
+<section id="candidates">
+  <h2>今天值得開題</h2>
+  <div class="section-desc">日報替理事長挑出的候選，請在 LINE 回「做＋部門／不做／觀察」</div>
+  
+<div class="empty-state">
+  <p class="empty-title">今天沒有建議開題的新聞</p>
+</div>
+  
+<div class="empty-state">
+  <p class="empty-desc">目前每一題走到哪一步，請看<a href="https://claude.ai/artifact/UYGwjUYkBzJ4yGodUiHUGa" target="_blank" rel="noopener">快速倡議看板</a></p>
+</div>
+</section>
+
+<section class="ai-insight" id="insight">
+  <h2>國教盟小編心得整理</h2>
+  <div class="ai-badge">由 Claude Sonnet 4.5 協助整理</div>
+  <p>⚠️ AI 心得失敗（HTTP 401）：{"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiEgBXfdAT7XJpfVMGEnL"}</p>
+</section>
+
+</main>
+
+<footer>
+  <p>本日報由國教行動聯盟（AABE）每日 18:00 自動生成 · 6 大議題類別 + 4 國際來源 + AI 觀察整理</p>
+  <p>網址：<a href="https://naer-tw.github.io/daily-news/">naer-tw.github.io/daily-news/</a></p>
+</footer>
+
+<script>
+function toggleTheme() {
+  var t = document.body.dataset.theme;
+  document.body.dataset.theme = (t === 'dark') ? 'light' : 'dark';
+  localStorage.setItem('theme', document.body.dataset.theme);
+  document.querySelector('.theme-toggle').textContent = document.body.dataset.theme === 'dark' ? '☀️' : '🌙';
+}
+(function() {
+  var saved = localStorage.getItem('theme') || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  document.body.dataset.theme = saved;
+  document.querySelector('.theme-toggle').textContent = saved === 'dark' ? '☀️' : '🌙';
+})();
+</script>
+
+</body>
+</html>
